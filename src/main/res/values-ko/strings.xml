@@ -500,4 +500,13 @@
     <string name="intro_permission_usageaccess_warning">Android 13 이후부터, Play Store가 아닌 소스에서 설치한 앱은 특정 권한에 대한 접근이 제한됩니다. 만약 권한이 제한되었다는 경고가 표시되면, 다음 절차를 따르시기 바랍니다.\n1. 설정 → 앱에서 Neo Backup을 엽니다.\n2. 우상단 구석의 3점 메뉴를 누릅니다.\n3. 제한된 설정 허용을 선택하고 PIN/지문으로 확인합니다.\n4. 이 페이지로 돌아와 사용량 접근 권한을 부여합니다.</string>
     <string name="restore_password_override">다른 비밀번호 사용</string>
     <string name="restore_password_override_summary">설정 화면에서 설정해 둔 백업이 아닌, 이 백업에만 해당</string>
+    <string name="prefs_exportsettings">설정 내보내기</string>
+    <string name="prefs_exportsettings_summary">비밀번호와 암호화를 제외한 모든 설정을 내보냅니다.</string>
+    <string name="prefs_importsettings">설정 가져오기</string>
+    <string name="prefs_importsettings_summary">이전에 내보낸 파일에서 설정을 가져옵니다.</string>
+    <string name="settings_exported">설정 내보내기 성공</string>
+    <string name="settings_export_failed">설정 내보내기 실패</string>
+    <string name="settings_imported">설정 가져오기 성공</string>
+    <string name="settings_import_failed">설정 가져오기 실패</string>
+    <string name="settings_import_nofile">선택한 설정 파일 없음</string>
 </resources>
