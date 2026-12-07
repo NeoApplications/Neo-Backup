@@ -165,6 +165,7 @@ fun TextInput(
     text: TextFieldValue,
     modifier: Modifier = Modifier,
     placeholder: String = "",
+    displayText: String? = null,
     trailingIcon: (@Composable () -> Unit)? = null,
     focusInitially: Boolean = false,
     submitEachChange: Boolean = false,
@@ -209,7 +210,8 @@ fun TextInput(
             .onFocusChanged { focusState ->
                 editing = focusState.isFocused
             },
-        value = input.value,
+        value = if (!editing && displayText != null) TextFieldValue(displayText)
+        else input.value,
         enabled = clickTextToEdit,
         placeholder = { Text(text = placeholder, color = Color.Gray) },
         singleLine = false,
@@ -294,6 +296,7 @@ fun TextInput(
     text: String,
     modifier: Modifier = Modifier,
     placeholder: String = "",
+    displayText: String? = null,
     trailingIcon: (@Composable () -> Unit)? = null,
     focusInitially: Boolean = false,
     submitEachChange: Boolean = false,
@@ -306,6 +309,7 @@ fun TextInput(
         text = textFieldValue,
         modifier = modifier,
         placeholder = placeholder,
+        displayText = displayText,
         trailingIcon = trailingIcon,
         focusInitially = focusInitially,
         submitEachChange = submitEachChange,

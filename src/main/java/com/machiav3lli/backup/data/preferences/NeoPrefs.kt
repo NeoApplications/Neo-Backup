@@ -86,6 +86,7 @@ import com.machiav3lli.backup.utils.restartApp
 import com.machiav3lli.backup.utils.scheduleAlarmsOnce
 import com.machiav3lli.backup.utils.setBackupDir
 import com.machiav3lli.backup.utils.setCustomTheme
+import com.machiav3lli.backup.utils.toReadableLocation
 import kotlinx.coroutines.MainScope
 import kotlinx.coroutines.flow.Flow
 import kotlinx.coroutines.flow.flowOf
@@ -383,6 +384,7 @@ class NeoPrefs private constructor(val context: Context) : KoinComponent {
                 pref = pref as PrefEditString,
                 index = index,
                 groupSize = groupSize,
+                displayText = { it.toReadableLocation(context) },
                 onClick = {
                     launcher.launch(BACKUP_DIRECTORY_INTENT)
                 }

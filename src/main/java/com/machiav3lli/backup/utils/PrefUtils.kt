@@ -21,8 +21,11 @@ import android.app.KeyguardManager
 import android.content.Context
 import android.content.SharedPreferences
 import android.net.Uri
+import android.os.storage.StorageManager
+import android.os.storage.StorageVolume
 import android.provider.DocumentsContract
 import androidx.biometric.BiometricManager
+import androidx.core.net.toUri
 import androidx.preference.PreferenceManager
 import androidx.security.crypto.EncryptedSharedPreferences
 import androidx.security.crypto.MasterKey
@@ -153,6 +156,79 @@ fun backupFolderExists(uri: String? = null): Boolean {
     }
     return false
 }
+
+fun String.toReadableLocation(context: Context): String {
+    if (isBlank())
+        return this
+    val uri = runCatching { toUri() }.getOrNull()
+        ?: return getFilesystemLocation(context, this)
+    return try {
+        when (uri.scheme?.lowercase(Locale.ROOT)) {
+            "content"    -> uri.getDocumentLocation(context) ?: this
+            "file", null -> uri.path?.let { getFilesystemLocation(context, it) } ?: this
+            else         -> this
+        }
+    } catch (_: Throwable) {
+        this
+    }
+}
+
+private fun Uri.getDocumentLocation(context: Context): String? {
+    val documentId =
+        runCatching { DocumentsContract.getTreeDocumentId(this) }.getOrNull()
+            ?: runCatching { DocumentsContract.getDocumentId(this) }.getOrNull()
+            ?: return null
+    if (documentId.startsWith("raw:")) // some providers report raw paths (e.g. downloads)
+        return getFilesystemLocation(context, documentId.removePrefix("raw:"))
+    if (documentId.startsWith("/"))
+        return getFilesystemLocation(context, documentId)
+    val volume = documentId.substringBefore(':', "")
+    val subPath = documentId.substringAfter(':', "").trim('/')
+    val volumeRoot = getVolumeLabel(context, volume) ?: return null
+    return if (subPath.isEmpty()) volumeRoot else "$volumeRoot/$subPath"
+}
+
+private fun getVolumeLabel(context: Context, volume: String): String? {
+    if (volume.isEmpty())
+        return null
+    val isPrimary = volume.lowercase(Locale.ROOT) in setOf("primary", "home")
+    val storageVolume = getStorageVolumes(context).firstOrNull {
+        if (isPrimary)
+            it.isPrimary
+        else
+            it.uuid?.equals(volume, ignoreCase = true) == true
+    }
+    storageVolume?.let { return it.getDescription(context) }
+    return when {
+        isPrimary                              -> "/storage/emulated/0"
+        volume.length == 9 && volume[4] == '-' -> "/storage/$volume"
+        else                                   -> null
+    }
+}
+
+private fun getFilesystemLocation(context: Context, path: String): String {
+    val normalized = path.trimEnd('/')
+    getStorageVolumes(context).forEach { storageVolume ->
+        val roots = buildList {
+            if (storageVolume.isPrimary)
+                addAll(listOf("/storage/emulated/0", "/storage/self/primary", "/sdcard"))
+            storageVolume.uuid?.let { uuid ->
+                add("/storage/$uuid")
+                add("/mnt/media_rw/$uuid")
+            }
+        }
+        roots.firstOrNull { normalized == it || normalized.startsWith("$it/") }?.let { root ->
+            return storageVolume.getDescription(context) + normalized.removePrefix(root)
+        }
+    }
+    return path
+}
+
+private fun getStorageVolumes(context: Context): List<StorageVolume> =
+    (context.getSystemService(Context.STORAGE_SERVICE) as? StorageManager)
+        ?.storageVolumes
+        ?.toList()
+        ?: emptyList()
 
 fun setBackupDir(uri: Uri): String {
     val fullUri = try {

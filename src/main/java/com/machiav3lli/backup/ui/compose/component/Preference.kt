@@ -435,6 +435,7 @@ fun StringEditPreference(
     dirty: Boolean = pref.dirty.value,
     index: Int = 0,
     groupSize: Int = 1,
+    displayText: ((String) -> String)? = null,
     onClick: (() -> Unit)? = null,
 ) {
     BasePreference(
@@ -450,6 +451,7 @@ fun StringEditPreference(
             TextInput(
                 pref.value,
                 modifier = Modifier.fillMaxWidth(),
+                displayText = displayText?.invoke(pref.value),
                 onClick = onClick,
             ) {
                 pref.value = it
@@ -466,6 +468,7 @@ fun StringEditPreference(
     dirty: Boolean = pref.dirty.value,
     index: Int = 0,
     groupSize: Int = 1,
+    displayText: ((String) -> String)? = null,
     onClick: (() -> Unit)? = null,
 ) {
     val value by pref.state
@@ -482,6 +485,7 @@ fun StringEditPreference(
             TextInput(
                 value,
                 modifier = Modifier.fillMaxWidth(),
+                displayText = displayText?.invoke(value),
                 onClick = onClick,
             ) {
                 runBlocking { pref.set(it) }
@@ -528,7 +532,7 @@ fun StringEditPreferencePreview() {
             titleId = R.string.prefs_pathbackupfolder,
             icon = Phosphor.FolderNotch,
             iconTint = { if (backupFolderExists()) Color.Green else Color.Red },
-            defaultValue = "path/to/backup/folder",
+            defaultValue = "content://com.android.externalstorage.documents/tree/primary%3ANB/document/primary%3ANB",
         )
 
         StringEditPreference(
