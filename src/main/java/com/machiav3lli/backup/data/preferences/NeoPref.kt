@@ -19,6 +19,7 @@ import com.machiav3lli.backup.ui.compose.component.EnumPreference
 import com.machiav3lli.backup.ui.compose.component.IntPreference
 import com.machiav3lli.backup.ui.compose.component.LaunchPreference
 import com.machiav3lli.backup.ui.compose.component.ListPreference
+import com.machiav3lli.backup.ui.compose.component.PasswordPreference
 import com.machiav3lli.backup.ui.compose.component.StringEditPreference
 import com.machiav3lli.backup.ui.compose.component.StringPreference
 import com.machiav3lli.backup.ui.compose.component.StringSetPreference
@@ -176,6 +177,39 @@ class PrefList(
     UI = UI ?: { pref, onDialogUI, index, groupSize ->
         ListPreference(
             pref = pref as PrefList,
+            index = index,
+            groupSize = groupSize,
+            onClick = { onDialogUI(pref) },
+        )
+    },
+    icon = icon,
+    iconTint = iconTint,
+    onChanged = onChanged,
+    dataStore = dataStore,
+    dataStoreKey = dataStoreKey,
+)
+
+class PrefPassword(
+    dataStore: DataStore<Preferences>,
+    dataStoreKey: Preferences.Key<String>,
+    defaultValue: String,
+    @StringRes titleId: Int = -1,
+    @StringRes summaryId: Int = -1,
+    summary: String? = null,
+    private: Boolean = true,
+    UI: PrefUI? = null,
+    icon: ImageVector? = null,
+    iconTint: ((PrefDelegate<out Any>) -> Color)? = null,
+    onChanged: (suspend (PrefDelegate<out Any>) -> Unit)? = null,
+) : PrefString(
+    private = private,
+    defaultValue = defaultValue,
+    titleId = titleId,
+    summaryId = summaryId,
+    summary = summary,
+    UI = UI ?: { pref, onDialogUI, index, groupSize ->
+        PasswordPreference(
+            pref = pref as PrefPassword,
             index = index,
             groupSize = groupSize,
             onClick = { onDialogUI(pref) },

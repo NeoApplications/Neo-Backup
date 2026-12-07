@@ -550,7 +550,7 @@ class NeoPrefs private constructor(val context: Context) : KoinComponent {
         onClick = { NeoApp.main?.moveTo(NavRoute.Encryption) },
     )
 
-    val password = PrefString(
+    val password = PrefPassword(
         dataStore = dataStore,
         dataStoreKey = ServicePrefKey.ENCRYPTION_PASSWORD,
         defaultValue = "",
@@ -559,7 +559,7 @@ class NeoPrefs private constructor(val context: Context) : KoinComponent {
         icon = Phosphor.Password,
         iconTint = { pref ->
             val p = pref as PrefString
-            if (p.value.isNotEmpty()) Color.Green else Color.Gray
+            if (p.value.isNotEmpty() && encryptionMode.value == ENCRYPTION.PASSWORD.ordinal) Color.Green else Color.Gray
         },
     )
 
@@ -600,7 +600,7 @@ class NeoPrefs private constructor(val context: Context) : KoinComponent {
         },
     )
 
-    val pgpPasscode = PrefString(
+    val pgpPasscode = PrefPassword(
         dataStore = dataStore,
         dataStoreKey = ServicePrefKey.PGP_PASSCODE,
         defaultValue = "",
