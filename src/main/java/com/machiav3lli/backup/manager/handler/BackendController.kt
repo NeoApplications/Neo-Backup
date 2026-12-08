@@ -51,6 +51,8 @@ import com.machiav3lli.backup.utils.TraceUtils.beginNanoTimer
 import com.machiav3lli.backup.utils.TraceUtils.endNanoTimer
 import com.machiav3lli.backup.utils.TraceUtils.formatBackups
 import com.machiav3lli.backup.utils.TraceUtils.logNanoTiming
+import kotlinx.collections.immutable.ImmutableSet
+import kotlinx.collections.immutable.toImmutableSet
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.asCoroutineDispatcher
 import kotlinx.coroutines.coroutineScope
@@ -532,7 +534,7 @@ suspend fun scanBackups(
     directoryCache.clear()
 }
 
-fun findBackupsAll(forceTrace: Boolean = false): Map<String, Set<Backup>> {
+fun findBackupsAll(forceTrace: Boolean = false): Map<String, ImmutableSet<Backup>> {
     NeoApp.beginBusy("findBackups")
     try {
         clearThreadStats()
@@ -563,7 +565,7 @@ fun findBackupsAll(forceTrace: Boolean = false): Map<String, Set<Backup>> {
 fun findBackupsPackage(
     packageName: String,
     forceTrace: Boolean = false,
-): Map<String, Set<Backup>> {
+): Map<String, ImmutableSet<Backup>> {
     val backupsMap = scanBackupsInternal(
         packageName = packageName,
         damagedOp = null,
@@ -587,7 +589,7 @@ fun findBackupsPackage(
 fun Context.findBackupsAndClean(
     damagedOp: DamagedOp,
     forceTrace: Boolean = false,
-): Map<String, Set<Backup>> =
+): Map<String, ImmutableSet<Backup>> =
     runCatching {
         invalidateCacheForPackage()
         scanBackupsInternal(
@@ -603,9 +605,15 @@ private fun scanBackupsInternal(
     packageName: String,
     damagedOp: DamagedOp?,
     forceTrace: Boolean,
-): Map<String, Set<Backup>> {
+): Map<String, ImmutableSet<Backup>> {
     val backupsMap = ConcurrentHashMap<String, MutableSet<Backup>>()
     val backupRoot = NeoApp.backupRoot ?: return emptyMap()
+
+    fun collect(backup: Backup) {
+        backupsMap
+            .computeIfAbsent(backup.packageName) { ConcurrentHashMap.newKeySet() }
+            .add(backup)
+    }
 
     runBlocking {
         scanBackups(
@@ -616,28 +624,22 @@ private fun scanBackupsInternal(
             forceTrace = forceTrace,
             onValidBackup = { props ->
                 Backup.createFrom(props)
-                    ?.let { backup ->
-                        backupsMap.getOrPut(backup.packageName) { mutableSetOf() }
-                            .add(backup)
-                    }
+                    ?.let(::collect)
             },
             onInvalidBackup = { dir: StorageFile, props: StorageFile?, pkg: String?, why: String? ->
                 if (pref_createInvalidBackups.value) {
                     Backup.createInvalidFrom(dir, props, pkg, why)
-                        ?.let { backup ->
-                            backupsMap.getOrPut(backup.packageName) { mutableSetOf() }
-                                .add(backup)
-                        }
+                        ?.let(::collect)
                 }
             }
         )
     }
 
-    return backupsMap
+    return backupsMap.mapValues { (_, backups) -> backups.toImmutableSet() }
 }
 
 suspend fun Context.updateAppTables(
-    backupsMap: Map<String, Set<Backup>>,
+    backupsMap: Map<String, ImmutableSet<Backup>>,
     installedPackageInfos: List<PackageInfo>,
     specialInfos: List<SpecialInfo>,
 ) {

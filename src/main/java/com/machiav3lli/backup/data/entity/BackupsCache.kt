@@ -1,6 +1,9 @@
 package com.machiav3lli.backup.data.entity
 
 import com.machiav3lli.backup.data.dbs.entity.Backup
+import kotlinx.collections.immutable.ImmutableSet
+import kotlinx.collections.immutable.persistentSetOf
+import kotlinx.collections.immutable.toImmutableSet
 import kotlinx.coroutines.flow.Flow
 import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.flow.asStateFlow
@@ -10,7 +13,7 @@ import kotlinx.coroutines.sync.withLock
 import java.util.concurrent.ConcurrentHashMap
 
 class BackupsCache {
-    private val backupsMap = ConcurrentHashMap<String, Set<Backup>>()
+    private val backupsMap = ConcurrentHashMap<String, ImmutableSet<Backup>>()
     private val mutex = Mutex()
     private val _updateTrigger = MutableStateFlow(0L)
 
@@ -18,34 +21,34 @@ class BackupsCache {
     var isInitialized: Boolean = false
         private set
 
-    fun observeBackupsMap(): Flow<Map<String, Set<Backup>>> =
+    fun observeBackupsMap(): Flow<Map<String, ImmutableSet<Backup>>> =
         _updateTrigger.asStateFlow().map { backupsMap.toMap() }
 
     fun observeBackupsList(): Flow<List<Backup>> =
         _updateTrigger.asStateFlow().map { backupsMap.values.flatten() }
 
-    fun observeBackups(packageName: String): Flow<Set<Backup>> =
-        _updateTrigger.asStateFlow().map { backupsMap[packageName] ?: emptySet() }
+    fun observeBackups(packageName: String): Flow<ImmutableSet<Backup>> =
+        _updateTrigger.asStateFlow().map { backupsMap[packageName] ?: persistentSetOf() }
 
-    fun getBackups(packageName: String): Set<Backup> =
-        backupsMap[packageName] ?: emptySet()
+    fun getBackups(packageName: String): ImmutableSet<Backup> =
+        backupsMap[packageName] ?: persistentSetOf()
 
-    fun getBackupsMap(): Map<String, Set<Backup>> = backupsMap.toMap()
+    fun getBackupsMap(): Map<String, ImmutableSet<Backup>> = backupsMap.toMap()
 
     fun getBackupsList(): List<Backup> = backupsMap.values.flatten()
 
     // SYNC SETTERS
-    suspend fun updateBackups(packageName: String, backups: Set<Backup>) {
+    suspend fun updateBackups(packageName: String, backups: ImmutableSet<Backup>) {
         mutex.withLock {
-            backupsMap[packageName] = backups
+            backupsMap[packageName] = backups.toImmutableSet()
             triggerUpdate()
         }
     }
 
-    suspend fun replaceAll(backups: Map<String, Set<Backup>>) {
+    suspend fun replaceAll(backups: Map<String, ImmutableSet<Backup>>) {
         mutex.withLock {
             backupsMap.clear()
-            backupsMap.putAll(backups)
+            backupsMap.putAll(backups.mapValues { (_, bkups) -> bkups.toImmutableSet() })
             isInitialized = true
             triggerUpdate()
         }
@@ -81,5 +84,5 @@ class BackupsCache {
 
     fun getBackupsCount(): Int = backupsMap.values.sumOf { it.size }
 
-    fun getPackagesWithBackups(): Set<String> = backupsMap.keys
+    fun getPackagesWithBackups(): ImmutableSet<String> = backupsMap.keys.toImmutableSet()
 }

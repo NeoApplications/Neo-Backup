@@ -10,6 +10,8 @@ import com.machiav3lli.backup.data.entity.Package
 import com.machiav3lli.backup.manager.handler.LogsHandler
 import com.machiav3lli.backup.manager.handler.ShellCommands
 import com.machiav3lli.backup.utils.toPackageList
+import kotlinx.collections.immutable.ImmutableSet
+import kotlinx.collections.immutable.toImmutableSet
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.flow.Flow
 import kotlinx.coroutines.flow.combine
@@ -71,10 +73,10 @@ class PackageRepository(
         dao.updateList(*appInfos)
 
     fun updatePackageBackups(packageName: String, backups: Set<Backup>) = runBlocking(cc) {
-        backupsCache.updateBackups(packageName, backups)
+        backupsCache.updateBackups(packageName, backups.toImmutableSet())
     }
 
-    fun replaceAllBackups(backups: Map<String, Set<Backup>>) = runBlocking(cc) {
+    fun replaceAllBackups(backups: Map<String, ImmutableSet<Backup>>) = runBlocking(cc) {
         backupsCache.replaceAll(backups)
     }
 
