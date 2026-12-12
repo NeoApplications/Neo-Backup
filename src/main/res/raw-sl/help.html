@@ -1,20 +1,20 @@
 <html>
     <body>
-        <p><strong>Backup modes</strong>: An app can be backed up with only its apk, only its data or both. An app not currently installed can only be restored if the apk is present. Three special types of data is supported extra to the main data: device protected data, external data and obb data.
+        <p><strong>Načini varnostnega kopiranja</strong>: Aplikacijo je mogoče varnostno kopirati samo z njenim APK-jem, samo z njenimi podatki ali z obema. Aplikacijo, ki trenutno ni nameščena, je mogoče obnoviti le, če je na voljo APK. Poleg glavnih podatkov so podprte še tri posebne vrste podatkov: podatki, zaščiteni na napravi, zunanji podatki in OBB-podatki.
         </p>
-        <p><strong>Delete backup</strong>: Deletes the backup files for a specific backup instance. While "delete backups" delete all of the backups of the chosen app.
+        <p><strong>Izbriši varnostno kopijo</strong>: Izbriše datoteke varnostnih kopij za določeno varnostno kopijo. Medtem ko možnost »Izbriši varnostne kopije« izbriše vse varnostne kopije izbrane aplikacije.
         </p>
-        <p><strong>Uninstall</strong>: Somewhat more aggressive than a normal uninstall. In addition to doing a normal uninstall via Android commands, uninstalling from OAndBackupX deletes files the app might have left over in /data/app-lib/.
+        <p><strong>Odstrani</strong>: Nekoliko bolj agresivna od običajne odstranitve. Poleg običajne odstranitve prek ukazov sistema Android odstranitev prek Neo Backup izbriše tudi datoteke, ki jih je aplikacija morda pustila v mapi /data/app-lib/.
         </p>
-        <p><strong>Enable / disable</strong>: Uses the Android `pm` script to enable or disable an app. Disabling an app removes it from the normal user interface without uninstalling it. This can be used for enabling or disabling an app for multiple users at a time (if the device has multiple users). Users are identified with an ID e.g. 0 is the first user (owner) 10 is usually the work profile.
+        <p><strong>Vklop / izklop</strong>: Uporablja skript `pm` sistema Android za vklop ali izklop aplikacije. Izklop aplikacije jo odstrani iz običajnega uporabniškega vmesnika, ne da bi jo odstranili. To se lahko uporabi za vklop ali izklop aplikacije za več uporabnikov hkrati (če ima naprava več uporabnikov). Uporabniki so označeni z ID-jem, npr. 0 je prvi uporabnik (lastnik), 10 pa je običajno delovni profil.
         </p>
-        <p><strong>Multiple users</strong>: Multi-user is still somewhat experimental but should work. Enabling and disabling only works after an initial install (not necessarily from OAndBackupx) or restore of the app.
+        <p><strong>Več uporabnikov</strong>: Funkcija za več uporabnikov je še vedno nekoliko eksperimentalna, vendar naj bi delovala. Vklop in izklop sta mogoča šele po prvotni namestitvi (ni nujno prek Neo Backup) ali obnovitvi aplikacije.
         </p>
-        <p><strong>System-less apps</strong>: Backup and restore of system-less apps installed as Magisk modules is not supported and trying it could lead to system failure and forcing you to format and flash it anew.
+        <p><strong>Aplikacije brez sistema</strong>: Varnostno kopiranje in obnovitev aplikacij brez sistema, nameščenih kot moduli Magisk, nista podprta; poskus tega lahko povzroči okvaro sistema in vas prisili, da ga formatirate ter ponovno namestite.
         </p>
-        <p><strong>Navigation</strong>: The navigation bar has "Settings", "Home", "Batch backup", "Batch restore" and "Schedule backups" (in that order). The number of apps upgraded after their last backup will be presented as a notification on "Home" button.
+        <p><strong>Navigacija</strong>: Navigacijska vrstica vsebuje možnosti »Nastavitve«, »Domov«, »Varnostno kopiranje v paketu«, »Obnovitev v paketu« in »Načrtovanje varnostnih kopij« (v tem vrstnem redu). Število aplikacij, ki so bile posodobljene po zadnjem varnostnem kopiranju, bo prikazano kot obvestilo na gumbu »Domov«.
         </p>
-        <p><strong>Apps using Keystore</strong>: Android has an encrypted storage for sensitive data. Apps that make use of this to store login data or some keys for its function can't be restored successfully. Two examples of such apps are Signal and Element(Riot).
+        <p><strong>Aplikacije, ki uporabljajo Keystore</strong>: Android ima šifrirano shrambo za občutljive podatke. Aplikacij, ki to shranjevališče uporabljajo za shranjevanje podatkov za prijavo ali nekaterih ključev, potrebnih za delovanje, ni mogoče uspešno obnoviti. Dva primera takšnih aplikacij sta Signal in Element (Riot).
         </p>
     </body>
 </html>
