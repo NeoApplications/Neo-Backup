@@ -498,4 +498,13 @@
     <string name="intro_permission_usageaccess_warning">在 Android 13 及更高版本中，从 Play 商店以外的来源安装的应用对某些权限的访问会受到限制。如果您看到受限制的权限的警告，请按照以下步骤操作：\n1. 从设置 → 应用打开 Neo Backup。\n2. 点击右上角的三点菜单。\n3. 选择“允许受限制的设置”，并使用您的 PIN 码或指纹进行确认。\n4. 返回此页面并授予使用情况访问权限。</string>
     <string name="restore_password_override">使用另一个密码</string>
     <string name="restore_password_override_summary">仅限本次还原操作，而非设置中设定的密码</string>
+    <string name="prefs_exportsettings">导出设置</string>
+    <string name="prefs_exportsettings_summary">导出除密码和加密之外的所有设置。</string>
+    <string name="prefs_importsettings">导入设置</string>
+    <string name="prefs_importsettings_summary">从先前导出的文件导入设置。</string>
+    <string name="settings_exported">设置已成功导出</string>
+    <string name="settings_export_failed">无法导出设置</string>
+    <string name="settings_imported">设置已成功导入</string>
+    <string name="settings_import_failed">无法导入设置</string>
+    <string name="settings_import_nofile">未选择设置文件</string>
 </resources>
