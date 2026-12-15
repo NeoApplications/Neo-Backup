@@ -480,4 +480,17 @@
     <string name="keep_android_open_notice">Android\'in özgürlüğü Google tarafından tehlikeye girmiştir. Yardımınıza ihtiyacımız var: https://keepandroidopen.org/</string>
     <string name="setup_FORMAT">Kurulum: %s</string>
     <string name="permissions">İzinler</string>
+    <string name="night_mode">Gece modu</string>
+    <string name="system">Sistem</string>
+    <string name="dynamic_colors">Dinamik renkler</string>
+    <string name="dynamic_theme">Dinamik</string>
+    <string name="black_theme">Siyah tema</string>
+    <string name="seed_color">Tohum rengi</string>
+    <string name="contrast_level">Kontrast</string>
+    <string name="palette_style">Renk paleti</string>
+    <string name="contrast_default">Varsayılan</string>
+    <string name="contrast_medium">Orta</string>
+    <string name="contrast_high">Yüksek</string>
+    <string name="palette_neutral">Nötr</string>
+    <string name="palette_tonal">Tonal</string>
 </resources>
