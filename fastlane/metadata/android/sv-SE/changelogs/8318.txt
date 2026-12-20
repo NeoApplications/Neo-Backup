@@ -1,0 +1,7 @@
+Tillagt: injicera DB och WorkHandler med Koin
+Tillagt: insticksmodulsida (i utvecklarpanelen)
+Rättat: antal körande jobb
+Uppdaterat: visa sekunder i schemaräknaren endast när mindre än 10 min återstår
+Uppdaterat: färglägg lösenordsikonen när den är (in)aktiv
+Uppdaterat: förnyat alla dialogknappar
++ mer än 30 incheckningar och 20 översättningsbidrag

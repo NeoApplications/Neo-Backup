@@ -1,0 +1,8 @@
+- Tillagt: stöd för dynamiska färger (även kallat Material You)
+- Tillagt: storlek på säkerhetskopior (endast nya säkerhetskopior)
+- Tillagt: taggar och anteckningar
+- Tillagt: valfri informationslogg i topBar
+- Tillagt: installationspaketets namn
+- Tillagt: sessionsbaserad installation (behövs på Android 13)
+- Rättat: data återställs efter omstart
+Läs hela ändringsloggen för mer information

@@ -1,0 +1,7 @@
+Tillagt: beständiga säkerhetskopior
+Tillagt: spara/läs in val i snabbmenyn
+Rättat: stöd för SU-implementationer utanför Magisk
+Rättat: appens tillstånd initieras på nytt när skärmen roteras
+Uppdaterat: tillåt svepning mellan sidor
+Uppdaterat: förenklat gränssnittet
+och mycket mer i den fullständiga ändringsloggen…

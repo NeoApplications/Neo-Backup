@@ -1,0 +1,7 @@
+Tillagt: detaljer om anpassad lista, spärrlista och paket att säkerhetskopiera vid manuell schemastart
+Tillagt: varningsdialog när en app läggs till i den globala spärrlistan eller ett schema tas bort
+Rättat: ScheduleService startas inte efter omstart (tack @jenna-66)
+Rättat: hitta lämpligt skalkommando på Android 9 och äldre.
+Uppdaterat: användarappar som standardsorteringsfilter i huvudvyn och för scheman
+Uppdaterat: förnyat de flesta sidor samt layouterna för etiketter, taggar och knappar
++ mer än 40 incheckningar, 40 översättningar

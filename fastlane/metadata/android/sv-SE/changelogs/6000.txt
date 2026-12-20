@@ -1,0 +1,9 @@
+DATA MÅSTE RENSAS
+* Tillagt: export/import av scheman
+* Tillagt: stöd för stigande/fallande sortering
+* Uppdaterat: den globala spärrlistan gäller huvudvyn
+* Uppdaterat: kryssrutor för lägen i dialogerna för säkerhetskopiering, återställning och schemaläggning
+* Rättat: scheman körs inte i tid
+* Rättat: fördröjda aviseringar från vissa återställda appar
+* Tillagt: katalanska
+* Massor av andra förbättringar och rättningar

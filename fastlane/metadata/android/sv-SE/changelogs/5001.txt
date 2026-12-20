@@ -1,0 +1,6 @@
+* Uppdaterat: förbättrat funktionen för skalkommandon (@hg42)
+* Rättat: korrekt SELinux-kontext (@jakeler & @hg42)
+* Rättat: säkerhetskopiering misslyckas för filer med dubbla blanksteg i namnet (@jakeler)
+* Rättat: undantag kastas för sockets och andra specialfiler (@hg42)
+* Rättat: säkerhetskopiering misslyckas för filer med dubbla blanksteg i namnet (@jakeler)
+* Uppdaterade översättningar: polska, portugisiska, kinesiska, grekiska, tyska, franska, norska, nederländska, spanska, italienska, indonesiska, japanska, ryska

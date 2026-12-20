@@ -1,0 +1,8 @@
+Tillagt: ny appikon
+Tillagt: roterande uppdateringsknapp
+Rättat: dolt problem med Lucky Patcher
+Rättat: Phh su + inherited+enforcing
+Rättat: paketen uppdateras inte vid start
+Uppdaterat: förnyat navigeringsfältet och sökfältet
+Uppdaterat: ytterligare ett alternativ för bakgrunden vid arbete med grå övertoning
++ mer än 80 incheckningar och 10 översättningsbidrag

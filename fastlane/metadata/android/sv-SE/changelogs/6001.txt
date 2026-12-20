@@ -1,0 +1,4 @@
+* Rättat: kryssrutan för att utesluta systemappar i schemavyn
+* Rättat: import av värdet för att utesluta systemappar vid schemaimport
+* Tillagt: vietnamesiska, hindi och ukrainska
+* Uppdaterade översättningar: arabiska, spanska, italienska, portugisiska, ryska, katalanska, turkiska, indonesiska

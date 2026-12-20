@@ -1,0 +1,8 @@
+Tillagt: kontrollera om lagringsutrymmet räcker för säkerhetskopian
+Tillagt: slumpmässiga namn för nya scheman
+Rättat: färre falskt negativa checkroot-resultat
+Uppdaterat: tillförlitligare rensning av scheman
+Uppdaterat: färre omberäkningar av gränssnittet där det är möjligt
+Uppdaterat: förenklat flera gränssnittskomponenter och sidor
+Borttaget: alternativ för animerad bakgrund
++ mer än 70 incheckningar, 20 översättningar

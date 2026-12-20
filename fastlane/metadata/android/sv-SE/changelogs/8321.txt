@@ -1,0 +1,6 @@
+Rättat: funktionsfel efter återgång från inställningarna (Koin-anrop och avgränsning)
+Rättat: krasch när databasanrop till förrådet görs på gränssnittstråden
+Uppdaterat: förbättrad hantering av korutiner i förråden
+Uppdaterat: alternativ blocklayout är nu standard
+Uppdaterat: förnyat inställningarnas färgsättning
++ mer än 15 incheckningar, 6 översättningar

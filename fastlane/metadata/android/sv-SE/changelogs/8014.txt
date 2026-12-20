@@ -1,0 +1,9 @@
+Det här är en snabbkorrigeringsversion baserad på 8.0.0-alpha14 eftersom en oavsiktlig version släpptes för ett par veckor sedan.
+Den rättar problemen med den oavsiktliga versionen och fungerar tillförlitligt, men är fortfarande jämförelsevis långsam eftersom Compose ännu inte ger bästa prestanda och en fullständig version skulle ta lång tid. Så länge, här är några höjdpunkter:
+* Uppdaterat: nytt uppdateringsformat (appen stöder fortfarande äldre format)
+* Rättat: alla problem med Android 12 i version 7
+* Tillagt: säkerhetskopiering och återställning av angivna behörigheter
+* Uppdaterat: mindre behov av manuell uppdatering
+* Rättat: de flesta specialsäkerhetskopiorna (behöver testas mer)
+* Taggar och anteckningar är tillfälligt avstängda
+Läs hela ändringsloggen för mer information

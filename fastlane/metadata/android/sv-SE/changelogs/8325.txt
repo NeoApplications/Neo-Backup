@@ -1,0 +1,8 @@
+- Tillagt: sökfält i dialogerna för spärrlistor och anpassade listor
+- Tillagt: kontrastteman
+- Rättat: schemaläggning (tillbaka till ScheduleService)
+- Rättat: säkerhetskopior tas bort för sällan eller för ofta
+- Rättat: kontrollera fungerande su-kommando om pref_suCommand är tomt (tack @hg42)
+- Uppdaterat: återställ huvudikonens färger i NB
+- Uppdaterat: senaste säkerhetskopieringsvalen är nu standard i dialogen
++ mer än 15 incheckningar, 30 översättningar

@@ -1,0 +1,6 @@
+**OAndBackupX 0.9.8**
+* Rättat: kom ihåg filter
+* Rättat: val av värde för äldre säkerhetskopior
+* Rättat: tom filtrerad lista orsakar krasch
+* Justerat schemaläggarens gränssnitt
+* Andra justeringar

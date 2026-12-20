@@ -1,0 +1,9 @@
+**OAndBackupX 1.3.0**
+* Uppdaterat: nytt filtersystem
+* Uppdaterat: kortare väntetid på startskärmen
+* Tillagt: stöd för delade APK-filer (behöver testas mer, tack @Tiefkuehlpizze)
+* Uppdaterat: sökning stöder paketnamn
+* Rättat: cachen hittas inte och fel med symboliska länkar
+* Tillagt: stöd för OBB (behöver testas mer)
+* Tillagda språk: italienska, kinesiska, turkiska, polska (tack @Urnyx05 @tuchit @scrubjay55 @Antyradek)
+* Övrigt: justeringar av gränssnitt och prestanda

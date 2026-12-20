@@ -1,0 +1,10 @@
+**OAndBackupX 3.1.0**
+
+* Borttaget: stöd för Android Nougat
+* Tillagt: nytt taggsystem
+* Tillagt: inställning för biometriskt lås
+* Uppdaterat: hela gränssnittet
+* Uppdaterat: externa data och OBB är nu avstängda som standard
+* Rättat: vissa gränssnittskrascher
+* Bytt till Affero GPL v3
+och mycket mer

@@ -1,0 +1,5 @@
+**OAndBackupX 0.9.10**
+* Skrivit om: schemaläggaren (behöver testas ingående)
+* Rättat: länkar i hjälpen
+* Rensat upp koden
+* Små justeringar av gränssnittet

@@ -1,0 +1,5 @@
+Tillagt: ForegroundServiceType för arbeten (krävs på Android 14)
+Rättat: krasch vid säkerhetskopiering/återställning
+Uppdaterat: TargetSDK 34
+Borttaget: tillfälligt alternativ för temafärger
+Uppdaterat: förnyat temafärgerna

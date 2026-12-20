@@ -1,0 +1,5 @@
+Rättat: scheman ignorerar specialobjekt i spärrlistor
+Rättat: scheman körs två gånger
+Tillagt: simulerade scheman
+Tillagt: fler spårningsinställningar
+Rättat: lägg till mellanrum i informationsetiketter

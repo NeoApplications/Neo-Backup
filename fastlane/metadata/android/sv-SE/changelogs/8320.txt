@@ -1,0 +1,7 @@
+Tillagt: alternativ för att gruppera ogiltiga säkerhetskopior (pref_createInvalidBackups)
+Rättat: upprepad oplanerad körning av schemalagda scheman
+Uppdaterat: ersätt anrop till WorkHandler och WorkManager med injicering
+Uppdaterat: gör ViewModels till singleton-objekt
+Rättat: blockerad start av appar efter tvångsstängning
+Rättat: schematimerns och appsidans reaktivitet
++ mer än 15 incheckningar

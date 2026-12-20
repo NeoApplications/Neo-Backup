@@ -1,0 +1,9 @@
+Tillagt: stöd för temaanpassad ikon på Android 13
+Tillagt: valbara objekt på startsidan med snabbmeny (behöver testas mer)
+Uppdaterat: nya ikoner (Phosphor-ikoner)
+Uppdaterat: tillåt säkerhetskopiering av appen själv
+Uppdaterat: förnyat lösenordsdialogen
+Rättat: hantering när apk-filen inte heter base.apk
+Rättat: appvyn uppdateras automatiskt efter avinstallation, aktivering, inaktivering eller återställning
+Rättat: krasch när appen återskapas med en vy öppen
+bland annat…

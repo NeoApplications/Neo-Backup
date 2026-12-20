@@ -1,0 +1,5 @@
+Tillagt: flöde för introduktionssidorna
+Tillagt: paketnamn i paketväljardialoger
+Rättat: appen uppdateras när inställningen för temakontrast ändras
+Borttaget: varningsdialog om kryptering
++ mer än 20 incheckningar, 30 översättningar

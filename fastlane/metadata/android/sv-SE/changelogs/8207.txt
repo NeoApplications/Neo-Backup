@@ -1,0 +1,5 @@
+Rättat: spärrlistor i scheman
+Rättat: scheman körs upprepade gånger
+Rättat: återställ terminalens fulla höjd
+Uppdaterat: separata tjänsteinställningar för säkerhetskopiering och återställning
+Uppdaterat: spårning är avstängd som standard
