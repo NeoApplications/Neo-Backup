@@ -1,0 +1,6 @@
+**OAndBackupX 1.1.0**
+* Tillagt: kryptering av datasäkerhetskopior
+* Rättat: scheman
+* Uppdaterat: aviseringsformatet
+* Justerat vissa gränssnittselement
+* och förbättrat prestandan

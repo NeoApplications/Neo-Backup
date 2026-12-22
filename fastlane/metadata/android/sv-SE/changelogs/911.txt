@@ -1,0 +1,7 @@
+**OAndBackupX 0.9.11**
+* Tillagt: rensa cache före säkerhetskopiering
+* Uppdaterat: etikettstilen
+* Tillagt: fråga om undantag från batterioptimering
+* Rättat: profilfelet (behöver testas)
+* Bytt från FilePicker till SAF
+* Justerat koden

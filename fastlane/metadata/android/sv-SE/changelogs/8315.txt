@@ -1,0 +1,7 @@
+Tillagt: knapp i appvyn för att tillämpa gränsen för säkerhetskopior
+Tillagt: tillåt återställning av gamla appar (äldre än Android 6) på Android 14+
+Tillagt: olika dynamiska och svarta teman
+Rättat: stöd för KernelSU
+Rättat: krasch vid återupptagning efter start från appvyn
+Uppdaterat: förnyat knapparna i appvyn
++ mer än 40 incheckningar och 60 översättningsbidrag

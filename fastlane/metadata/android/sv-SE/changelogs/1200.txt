@@ -1,0 +1,4 @@
+**OAndBackupX 1.2.0**
+* Uppdaterat: gränssnittet
+* Rättat: delning kraschar
+* Tillagt: alternativ för att säkerhetskopiera enhetsskyddade och externa data

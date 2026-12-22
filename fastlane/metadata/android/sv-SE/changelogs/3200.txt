@@ -1,0 +1,11 @@
+**OAndBackupX 3.2.0**
+
+* Tillagt: ny navigering
+* Tillagt: märke för uppdaterade appar i huvudvyn
+* Rättat: spara markerade objekt i batchvyn
+* Rättat: synkronisering av markera alla i batchvyn
+* Rättat: oväntat beteende vid sökfiltrering (orsakat av cachelagring)
+* Rättat: beteende när appen återupptas
+* Uppdaterat: snabbare uppdatering
+* Uppdaterat: förbättrad visuell prestanda (åtgärdsinstanser och öppningshastighet för vyer)
+* Uppdaterat: översättningar (norska, nederländska, turkiska, kinesiska, portugisiska)

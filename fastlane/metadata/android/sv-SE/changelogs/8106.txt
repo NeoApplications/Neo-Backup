@@ -1,0 +1,7 @@
+- Uppdaterat: migrerat navigeringen helt till Compose
+- Uppdaterat: layouter för BackupItem, välkomstsidan, behörighetssidan och appvyn
+- Uppdaterat: tillämpa sorterings- och filtreringsalternativ på vyns statistik
+- Uppdaterat: förnyat inställningsgränssnittet
+- Uppdaterat: gränssnittet för navigeringsfältets objekt
+- Rättat: inkonsekvent standardinställning för tema (@hg42)
+- Rättat: paketnamnet beskärs i appvyn

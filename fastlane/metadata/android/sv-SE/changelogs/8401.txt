@@ -1,0 +1,8 @@
+Tillagt: inställning för Neo-tema
+Tillagt: verktyg för export/import av inställningar
+Tillagt: möjlighet att åsidosätta lösenordet i dialogen för en enskild återställning
+Tillagt: vägledning för användare med begränsad åtkomstbehörighet
+Rättat: rapportering när dekryptering misslyckas vid återställning (t.ex. vid fel lösenord)
+Rättat: feljusterad schematid
+Uppdaterat: layouter enligt Material Design 3 Expressive
++ mer än 60 incheckningar, 50 översättningar

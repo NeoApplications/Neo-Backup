@@ -1,0 +1,8 @@
+Rättat: rullning i vyer
+Rättat: otymplig uppdateringsknapp på enheter med låg pixeltäthet
+Rättat: begränsa identifiering av pausade processer
+Rättat: rensa sökfältet när det stängs
+Uppdaterat: förnyat inställningarna (baserade på Compose)
+Uppdaterat: förnyat verktyget för export/import
+Uppdaterat: gränsen för hur många säkerhetskopior som sparas till 100
+Uppdaterat: dynamiskt tema

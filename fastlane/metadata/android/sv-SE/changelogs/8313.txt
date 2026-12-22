@@ -1,0 +1,6 @@
+Tillagt: animerade knappar i navigeringsfältet
+Rättat: scheman körs när appen inte är öppen
+Rättat: saknad platshållare för restorePackage i specialobjekten
+Rättat: navigeringsfältet överlappar vyer
+Rättat: krasch när appen startas om med appvyn öppen
++ mer än 10 översättningsbidrag

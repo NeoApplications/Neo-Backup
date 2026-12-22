@@ -1,0 +1,8 @@
+Tillagt: stöd för startskärmsgenvägar för att köra scheman
+Tillagt: knapp för att dela säkerhetskopior
+Tillagt: förslag på befintliga taggar i dialogen för att lägga till
+Rättat: återställning av wifi-säkerhetskopior på nyare Android-versioner
+Rättat: återställ Andy i platshållarikoner
+Uppdaterat: förnyat appsidan, batchsidan, säkerhetskopieobjekten och uppdateringsknappen
+Uppdaterat: förnyat sökfältet och de övre fälten
++ mer än 40 incheckningar, 20 översättningar

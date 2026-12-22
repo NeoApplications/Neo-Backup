@@ -1,0 +1,6 @@
+Rättat: felaktigt standardvärde för pmSuspend
+Rättat: textfärg för avstängda appar i appvyn
+Rättat: val av listobjekt
+Rättat: textfärg för inställningarnas skjutreglage
+Tillagt: adaptiva steg för inställningarnas skjutreglage
+Uppdaterat: gränssnittet för inställningarnas nedre navigeringsfält

@@ -1,0 +1,8 @@
+**OAndBackupX 0.9.12 (även kallad 1.0.0-rc1)**
+* Tillagt: genväg till appinformation i appvyn
+* Uppdaterat: flera gränssnittselement
+* Uppdaterat: ny standardmapp för säkerhetskopior /OAndBackupX
+* Rättat: adapterns beteende efter åtgärder
+* Rättat: adaptern kraschar
+* Bytt från att rensa appens cache till att undanta den från säkerhetskopiering (tack @icewind1991)
+* Justerat beteendet hos olika gränssnittselement

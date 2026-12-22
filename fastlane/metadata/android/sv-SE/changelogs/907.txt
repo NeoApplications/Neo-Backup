@@ -1,0 +1,4 @@
+**OAndBackupX 0.9.7**
+* Rättat: uppdateringslogik
+* Borttaget: PGP-kryptering och följning av symboliska länkar
+* Rensat upp koden

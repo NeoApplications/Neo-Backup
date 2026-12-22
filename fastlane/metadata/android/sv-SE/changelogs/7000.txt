@@ -1,0 +1,7 @@
+* Tillagt: temamotor
+* Tillagt: säkerhetskopiering av mediefiler
+* Tillagt: extrafält [anteckningar och taggar]
+* Tillagda språk: kinesiska (traditionell/Taiwan), portugisiska (Brasilien), litauiska.
+* Uppdaterat: förnyat gränssnitt (Material Design 3 och nya ikoner)
+* Rättat: återställning av Firefox (@hg42)
+och mer … läs hela ändringsloggen

@@ -1,0 +1,7 @@
+**NY HUVUDVERSION**: INKOMPATIBEL MED ÄLDRE VERSIONER
+**Första KOTLIN-versionen**
+SCHEMALAGDA ÅTGÄRDER KAN BARA PÅGÅ I 10 MINUTER (SYSTEMBEGRÄNSNING)
+* Tillagt: ange lägen för appar i batchdialogen
+* Rättat: beständig lagringsbehörighet
+* Rättat: stöd för Android 11
+* Alldeles för många andra förbättringar, rättningar och upprensningar

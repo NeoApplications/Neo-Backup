@@ -1,0 +1,4 @@
+Tillagt: scenöverlägg och tillhörande strategi
+Rättat: ScheduleReceiver körs vid omstart
+Uppdaterat: ersätt BottomSheetScaffold med Nav3-navigering för nederpaneler
++ mer än 70 incheckningar, 14 översättningar

@@ -1,0 +1,6 @@
+* Uppdaterat: omarbetat gränssnitt och användarupplevelse (i samarbete med @opepp)
+* Tillagt: verktyg för att spara applistan till en fil
+* Tillagt: väldigt många nya funktioner
+* Rättat: schemaläggning av säkerhetskopior
+* Uppdaterade översättningar
+* Bland mängder av andra förbättringar

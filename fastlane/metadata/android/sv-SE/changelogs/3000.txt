@@ -1,0 +1,10 @@
+##### DEN HÄR VERSIONEN ÄR INTE KOMPATIBEL MED TIDIGARE VERSIONER
+* Uppdaterat: standardmappen för säkerhetskopior till /OABX
+* Uppdaterat: skrivit om krypteringslösningen (tack @Pizze)
+* Uppdaterat: förnyat hjälp- och appvyn
+* Uppdaterat: clearCache-inställningen till excludeCache
+* Uppdaterat: skrivit om alla funktioner för skalkommandon (tack @Pizze)
+* Tillagt: sortering efter datastorlek
+* Tillagt: verktygstips för alla ikoner
+* Tillagt: knapp för att rensa cachen i appvyn
+* Tillagt: varningsdialog om att aktivera kryptering

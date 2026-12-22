@@ -1,0 +1,10 @@
+INKOMPATIBEL MED ÄLDRE VERSIONER
+**SÄMRE PRESTANDA**: beror på användningen av SAF jämfört med direkt åtkomst
+* Tillagt: stöd för Storage Access Framework
+* Tillagt: stöd för symboliska länkar och rör
+* Tillagt: stöd för flera säkerhetskopior
+* Tillagt: stöd för parallella batchåtgärder
+* Uppdaterat: nytt gränssnitt och ny användarupplevelse
+* Uppdaterat: taggsystemet
+* Uppdaterat: säkerhetskopiernas struktur
+* Många andra förbättringar, rättningar och upprensningar

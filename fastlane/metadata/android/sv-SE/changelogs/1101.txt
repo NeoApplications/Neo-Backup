@@ -1,0 +1,7 @@
+**OAndBackupX 1.1.1**
+* Tillagt: genväg till Exodus-rapporten i appvyn
+* Rättat: appen startar inte om en app har en ikon med mått på högst 0
+* Ändrat: standard är nu att kopiera OAndBackupX till säkerhetskopieringens överordnade mapp
+* Tillagt: grekiska (tack @tsiflimagas)
+* Uppdaterat: versalisering och engelska strängar (tack @atrate)
+* Uppdaterat: gjort kinesiska, nederländska, polska och svenska mer allmänna

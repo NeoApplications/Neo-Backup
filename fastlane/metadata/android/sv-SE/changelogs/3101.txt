@@ -1,0 +1,11 @@
+**OAndBackupX 3.1.1**
+
+* Tillagt: introduktionen
+* Tillagt: fält för kontroll av krypteringslösenord
+* Borttaget: inställning för Busybox-sökväg
+* Rättat: dagens datum visas i stället för datumet för senaste säkerhetskopian
+* Rättat: objektens uppdateringsmärkning uppdateras inte efter en ny säkerhetskopia
+* Uppdaterat: översättningar (norska, ryska, italienska, franska, nederländska, tyska)
+* Uppdaterat: kom ihåg sortering/filter är nu aktiverat som standard
+* Uppdaterat: biometriskt lås är nu avstängt som standard
+* Uppdaterat: dölj loggvisaren

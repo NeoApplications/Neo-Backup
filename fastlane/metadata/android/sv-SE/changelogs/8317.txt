@@ -1,0 +1,7 @@
+Tillagt: alternativ för Zstd-komprimering
+Tillagt: stöd för taggar i scheman
+Tillagt: sökning tar hänsyn till taggar och anteckningar
+Tillagt: knapp för att söka efter avinstallerad app i butiken
+Rättat: stöd för arbetsprofiler
+Uppdaterat: ikon för erkännande för OAndBackup
++ mer än 100 incheckningar och 20 översättningsbidrag

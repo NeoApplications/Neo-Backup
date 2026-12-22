@@ -1,0 +1,7 @@
+Tillagt: aktivera säkerhetskopiering/återställning i snabbmenyn
+Tillagt: utvecklarverktyg för avancerade användare
+Uppdaterat: förnyat bakänden för snabbare inläsning
+Uppdaterat: mer informativt loggfilformat
+Rättat: appvyn för avinstallerade paket utan säkerhetskopior tas bort och stängs
+Rättat: dubblerade scheman
++ mer än 350 incheckningar och 60 översättningsbidrag

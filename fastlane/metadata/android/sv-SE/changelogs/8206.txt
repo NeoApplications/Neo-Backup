@@ -1,0 +1,6 @@
+Tillagt: vy för batchinställningar
+Tillagt: verktygstips för knapparna för att markera alla i batchvyn
+Rättat: anteckningar och taggar i appvyn
+Rättat: loggen uppdateras inte när objekt tas bort
+Uppdaterat: förnyat layouten för taggarna
+mer i den fullständiga ändringsloggen…

@@ -1,0 +1,9 @@
+**OAndBackupX 2.0.0**
+* Bytt till sulib (tack @Tiefkuehlpizze)
+* Tagit bort oab-utils helt (tack @Tiefkuehlpizze)
+* Nya gränssnittselement för app-, filter- och schemavyn
+* Rättat: schemalagd säkerhetskopiering av enbart data
+* Rättat: komprimering av external/deData/obb enligt inställningarna
+* Rättat: komprimering av tomma external/deData/obb-mappar
+* Uppdaterat funktionen för att rensa cachen
+* Andra justeringar av gränssnitt och prestanda
